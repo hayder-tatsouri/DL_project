@@ -1,0 +1,13 @@
+,valeur
+n_jours,3774
+debut,2010-01-04
+fin,2024-12-31
+taux_hausse_global,0.544394381129075
+taux_hausse_train,0.5483101391650099
+taux_hausse_val,0.5702970297029702
+taux_hausse_test,0.5139442231075697
+kurtosis_exces,13.216778197202569
+skewness,-0.7259147263256057
+pire_jour,2020-03-16 (-12.765%)
+nb_jours_|r|>3sigma,58
+features_retenues,"ret, ret_l1, ret_l2, ret_l3, ret_l4, ma5_ratio, ma20_ratio, macd, rsi, mom10, vol20, boll_width, vol_chg, vol_ratio, dow_sin, dow_cos, month_sin, month_cos"

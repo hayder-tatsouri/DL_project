@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Résultats bruts régénérables (python -m src.run_all) : les tableaux .csv/.md et les figures, eux, sont versionnés
+report/results/*.pkl
+
+# Divers
+.DS_Store
+Thumbs.db

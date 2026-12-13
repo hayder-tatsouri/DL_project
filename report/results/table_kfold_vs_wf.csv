@@ -1,0 +1,5 @@
+modèle,AUC K-fold aléatoire (FAUX),AUC walk-forward 2017-24,AUC test 2022-24,écart K-fold - walk-forward
+LSTM,0.461 ± 0.033,0.492,0.485,-0.030
+CNN1D,0.462 ± 0.029,0.483,0.462,-0.021
+LogReg,0.479 ± 0.028,0.480,0.477,-0.001
+RandomForest,0.495 ± 0.022,0.486,0.479,+0.009

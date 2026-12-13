@@ -1,0 +1,4 @@
+série,ADF stat,p-value,conclusion
+Prix (Close),1.3751328883280403,0.99699819409645,NON stationnaire
+log(Prix),-0.3304350181902415,0.9210818469569665,NON stationnaire
+Rendement log,-13.342935731289185,5.870931810907772e-25,stationnaire (p<0.05)
