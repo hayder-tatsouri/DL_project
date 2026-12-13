@@ -111,16 +111,7 @@ report/
 3. **`src/run_all.py`** : le fil des expériences ; **`src/experiments.py`** : la préparation des données sans fuite.
 4. **`tests/test_pipeline.py`** : les garanties anti-fuite.
 
-## 7. Limites
 
-- Une seule période de test principale (2022-2024) et un seul actif principal ; les autres actifs sont indicatifs.
-- Seule la longueur de fenêtre `T` est optimisée ; les autres hyperparamètres (couches, dropout, taux d'apprentissage) sont fixes.
-- `T` est choisi sur 2020-2021, qui recouvre deux plis du walk-forward.
-- Pas de test statistique formel de comparaison entre modèles (Diebold-Mariano, DeLong).
-- Le K-fold aléatoire n'a pas gonflé les scores ici, faute de signal à exploiter ; son danger sur une cible plus persistante n'a pas été testé.
-
-Détail complet dans le rapport, §9.
-
-## 8. Technologies
+## 7. Technologies
 
 Python, PyTorch, scikit-learn, pandas, statsmodels (test ADF), matplotlib, yfinance, pytest.
